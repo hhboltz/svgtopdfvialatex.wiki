@@ -10,5 +10,6 @@ nmnbmbn
 1. 1. 1. * 1. sdlkd
 
 some code some code some code some code some code some code some code some code some code some code some code some code some code some code some code some code some code some code some code some code some code some code some code 
+
     for i in range(30):
          print(i)
